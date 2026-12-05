@@ -1,7 +1,7 @@
 # 07 — Data Flow, State Ownership & Persistence
 
 > **신규 보충 참고 지식.** 주제별 상태는 서로 다르다: **Data Flow [미학습]**, **State Ownership [진행 중]**, **Persistence와 Lifecycle [진행 중]**. 상세 근거는 [학습 대장](10-learning-evidence-and-open-questions.md).
-> 선행: [Boundary & Collaboration](06-system-boundary-and-collaboration.md) → 후속: [Reliability](05-use-case-flows-and-reliability.md), [Decisions](08-decisions-and-tradeoffs.md).
+> 선행: [Boundary & Collaboration](06-system-boundary-and-collaboration.md) → 후속: [Reliability](05-use-case-flows-and-reliability.md), [Decisions](08-decisions-tradeoffs-and-quality.md).
 
 ## 1. Data Flow — 데이터 하나를 끝까지 추적한다
 
